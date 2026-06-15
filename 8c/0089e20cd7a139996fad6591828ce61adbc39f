@@ -1,0 +1,19 @@
+文档/用户手册/原始差异.md
+  s_2679e4d5ddbbff::t_dd78b0bae91af1 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.16-trip",
+  "base_commit_sha": "8c0089e20cd7a139996fad6591828ce61adbc39f",
+  "prompts": {},
+  "sessions": {
+    "s_2679e4d5ddbbff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ecafc-b1f0-77c1-a8e3-38400d6544d4",
+        "model": "gpt-5.5"
+      },
+      "human_author": "yhan.zhang <yhan.zhang@trip.com>"
+    }
+  }
+}
